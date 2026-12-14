@@ -1560,7 +1560,8 @@
     "privacy": "Tietosuoja",
     "contact": "Yhteystiedot",
     "privacyPolicy": "Tietosuojaseloste",
-    "termsOfService": "Käyttöehdot"
+    "termsOfService": "Käyttöehdot",
+    "photoCredits": "Kuvien lähteet"
   },
   "educationServices": {
     "title": "Koulutuspalvelut",
@@ -1886,5 +1887,11 @@
     "formEmail": "Sähköpostiosoite",
     "formMessage": "Viesti",
     "formSubmit": "Lähetä kysely"
+  },
+  "credits": {
+    "title": "Kuvien lähteet ja lisenssit",
+    "intro": "Osa sivuston kuvista on peräisin Wikimedia Commonsista, ja niitä käytetään tässä lueteltujen lisenssien mukaisesti. Kuvien kokoa on muutettu verkkoa varten, muuten niitä ei ole muokattu.",
+    "author": "Tekijä",
+    "license": "Lisenssi"
   }
 }

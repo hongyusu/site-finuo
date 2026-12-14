@@ -20,6 +20,7 @@ const nextConfig = {
         { source: '/nordic/:country', destination: '/zh/nordic/:country' },
         { source: '/helsinki/:section', destination: '/zh/helsinki/:section' },
         { source: '/china/travel-guide', destination: '/zh/china/travel-guide' },
+        { source: '/credits', destination: '/zh/credits' },
       ],
     };
   },

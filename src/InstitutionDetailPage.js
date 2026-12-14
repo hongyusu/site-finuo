@@ -19,7 +19,7 @@ const fadeIn = {
   transition: { duration: 0.6, ease: [0.25, 0.1, 0.25, 1] },
 };
 
-// Photos from Wikimedia Commons — see public/images/institutions/CREDITS.md
+// Photos from Wikimedia Commons — credited on /credits (src/imageCredits.json)
 export const INSTITUTION_HEROES = {
   heureka: '/images/institutions/heureka-1.jpg',
   kisakallio: '/images/institutions/kisakallio-1.jpg',
@@ -36,8 +36,6 @@ const INSTITUTION_GALLERIES = {
   heureka: [
     '/images/institutions/heureka-1.jpg',
     '/images/institutions/heureka-2.jpg',
-    '/images/institutions/heureka-3.jpg',
-    '/images/institutions/heureka-4.jpg',
   ],
   kisakallio: [
     '/images/institutions/kisakallio-1.jpg',
@@ -45,11 +43,9 @@ const INSTITUTION_GALLERIES = {
   ],
   kuortane: [
     '/images/institutions/kuortane-1.jpg',
-    '/images/institutions/kuortane-2.jpg',
   ],
   helsinki: [
     '/images/institutions/helsinki-1.jpg',
-    '/images/institutions/helsinki-2.jpg',
     '/images/institutions/helsinki-3.jpg',
   ],
   aalto: [

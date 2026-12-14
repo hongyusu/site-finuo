@@ -29,7 +29,8 @@ function Copyright() {
 }
 
 export default function Footer() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const prefix = i18n.language && i18n.language !== 'zh' ? `/${i18n.language}` : '';
 
   return (
     <Container
@@ -178,6 +179,12 @@ export default function Footer() {
           </Typography>
           <Link color="text.secondary" href="#">
             {t('footer.termsOfService')}
+          </Link>
+          <Typography display="inline" sx={{ mx: 0.5, opacity: 0.5 }}>
+            &nbsp;•&nbsp;
+          </Typography>
+          <Link color="text.secondary" href={`${prefix}/credits`}>
+            {t('footer.photoCredits')}
           </Link>
           <Copyright />
         </div>

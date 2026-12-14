@@ -1560,7 +1560,8 @@
     "privacy": "Privacy",
     "contact": "Contact",
     "privacyPolicy": "Privacy Policy",
-    "termsOfService": "Terms of Service"
+    "termsOfService": "Terms of Service",
+    "photoCredits": "Photo credits"
   },
   "educationServices": {
     "title": "Education Services",
@@ -1886,5 +1887,11 @@
     "formEmail": "Email Address",
     "formMessage": "Message",
     "formSubmit": "Send Inquiry"
+  },
+  "credits": {
+    "title": "Photo credits and licences",
+    "intro": "Some photos on this site come from Wikimedia Commons and are used under the licences listed here. They have been resized for the web and are otherwise unchanged.",
+    "author": "Author",
+    "license": "Licence"
   }
 }

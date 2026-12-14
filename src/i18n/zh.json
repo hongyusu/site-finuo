@@ -1560,7 +1560,8 @@
     "privacy": "隐私",
     "contact": "联系我们",
     "privacyPolicy": "隐私政策",
-    "termsOfService": "服务条款"
+    "termsOfService": "服务条款",
+    "photoCredits": "图片来源"
   },
   "educationServices": {
     "title": "教育服务",
@@ -1886,5 +1887,11 @@
     "formEmail": "邮箱地址",
     "formMessage": "需求描述",
     "formSubmit": "发送咨询"
+  },
+  "credits": {
+    "title": "图片来源与授权",
+    "intro": "本站部分照片来自 Wikimedia Commons，按各自的授权协议使用。照片仅为适配网页而缩放，未作其他修改。",
+    "author": "作者",
+    "license": "授权"
   }
 }

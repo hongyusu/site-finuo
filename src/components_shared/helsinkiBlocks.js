@@ -14,7 +14,7 @@ import {
 // standalone /helsinki/* guide pages so both render from one source.
 
 export const HELSINKI_IMAGES = [
-  '/images/helsinki/helsinki-cathedral.png',
+  '/images/helsinki/helsinki-cathedral.jpg',
   '/images/helsinki/suomenlinna.jpg',
   '/images/helsinki/temppeliaukio.jpg',
   '/images/helsinki/kauppatori.jpg',

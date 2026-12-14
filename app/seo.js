@@ -201,7 +201,7 @@ export const OG_IMAGES = {
     shanghai: '/images/anhui/shanghai-18.jpeg',
   },
   helsinki: {
-    attractions: '/images/helsinki/helsinki-cathedral.png',
+    attractions: '/images/helsinki/helsinki-cathedral.jpg',
     'day-trips': '/images/helsinki/porvoo.jpg',
     restaurants: '/images/helsinki/loyly.jpg',
   },
