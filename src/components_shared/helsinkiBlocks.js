@@ -23,7 +23,7 @@ export const HELSINKI_IMAGES = [
   '/images/helsinki/loyly.jpg',
   '/images/helsinki/allas-sea-pool.jpg',
   '/images/helsinki/esplanadi.jpg',
-  '/images/helsinki/seurasaari.jpg',
+  '/images/helsinki/seurasaari-niemela.jpg',
   '/images/helsinki/uspenski.jpg',
   '/images/helsinki/sibelius.jpg',
   '/images/helsinki/kiasma.jpg',
